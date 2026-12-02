@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Calisthenics Photo Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/gallery.js" defer></script>
+</head>
+<body onload="initializeGallery()">
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="brand"><span class="brand-mark" aria-hidden="true">BC</span><span>Bodyweight Collective</span></div>
+            <span class="header-label">Movement / 06 frames</span>
+        </div>
+    </header>
+    <main>
+        <section class="intro" aria-labelledby="page-title">
+            <div>
+                <p class="eyebrow">01 / Bodyweight training</p>
+                <h1 id="page-title">Strength in<br class="desktop-break"> <span>every frame.</span></h1>
+            </div>
+            <div class="intro-copy">
+                <p>Six perspectives on strength, balance and control. Explore the movements behind calisthenics, one frame at a time.</p>
+                <p class="collection-meta">06 photographs <span aria-hidden="true">/</span> Interactive collection</p>
+            </div>
+        </section>
+        <section class="collection" aria-labelledby="collection-title">
+            <div class="section-heading">
+                <div><p class="eyebrow">02 / The collection</p><h2 id="collection-title">Explore the gallery</h2></div>
+                <p class="instructions">Hover over a photo or use <kbd>Tab</kbd> and <kbd>Shift</kbd> + <kbd>Tab</kbd> to explore.</p>
+            </div>
+            <div class="gallery-layout">
+                <div class="viewer">
+                    <div class="viewer-header"><span><span class="live-dot" aria-hidden="true"></span> Image preview</span><span class="viewer-tag">01–06</span></div>
+                    <div id="image" role="status"><span id="image-caption">Hover over an image below to display here.</span></div>
+                    <p class="viewer-note">The selected photograph and its description appear here.</p>
+                </div>
+                <div class="gallery" role="group" aria-label="Calisthenics photo thumbnails">
+                <figure class="photo-card">
+                    <img class="preview" src="images/planche.jpg"
+                alt="An athlete holding a horizontal planche on a bar against a blue sky"
+                onmouseover="upDate(this, event)" onmouseout="unDo(this, event)"
+                onfocus="upDate(this, event)" onblur="unDo(this, event)">
+                    <figcaption><span class="photo-number">01</span> Planche</figcaption>
+                </figure>
+                <figure class="photo-card">
+                    <img class="preview" src="images/handstand.jpg"
+                alt="An athlete balancing on one hand with bent legs in a bright room"
+                onmouseover="upDate(this, event)" onmouseout="unDo(this, event)"
+                onfocus="upDate(this, event)" onblur="unDo(this, event)">
+                    <figcaption><span class="photo-number">02</span> One-arm handstand</figcaption>
+                </figure>
+                <figure class="photo-card">
+                    <img class="preview" src="images/one-arm-horizontal-hold.jpg"
+                alt="An athlete holding his body horizontally with one hand gripping a bar at sunset"
+                onmouseover="upDate(this, event)" onmouseout="unDo(this, event)"
+                onfocus="upDate(this, event)" onblur="unDo(this, event)">
+                    <figcaption><span class="photo-number">03</span> One-arm horizontal hold</figcaption>
+                </figure>
+                <figure class="photo-card">
+                    <img class="preview" src="images/bar-support.jpg"
+                alt="An athlete supporting his body above a horizontal bar in an outdoor park"
+                onmouseover="upDate(this, event)" onmouseout="unDo(this, event)"
+                onfocus="upDate(this, event)" onblur="unDo(this, event)">
+                    <figcaption><span class="photo-number">04</span> Bar support</figcaption>
+                </figure>
+                <figure class="photo-card">
+                    <img class="preview" src="images/v-sit.jpg"
+                alt="An athlete supporting herself on bars with straight legs raised nearly vertically outdoors"
+                onmouseover="upDate(this, event)" onmouseout="unDo(this, event)"
+                onfocus="upDate(this, event)" onblur="unDo(this, event)">
+                    <figcaption><span class="photo-number">05</span> V-sit</figcaption>
+                </figure>
+                <figure class="photo-card">
+                    <img class="preview" src="images/weighted-pull-up.jpg"
+                alt="An athlete performing a weighted pull-up with a weight hanging from his belt indoors"
+                onmouseover="upDate(this, event)" onmouseout="unDo(this, event)"
+                onfocus="upDate(this, event)" onblur="unDo(this, event)">
+                    <figcaption><span class="photo-number">06</span> Weighted pull-up</figcaption>
+                </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer"><div class="footer-inner"><span>Bodyweight Collective</span><span>Calisthenics / Accessible photo gallery</span></div></footer>
+</body>
+</html>
